@@ -20,7 +20,7 @@
                                 <rect key="frame" x="0.0" y="59" width="393" height="759"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                 <prototypes>
-                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="FavoriteCell" id="d1a-0n-GmP">
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="FavoriteCell" id="d1a-0n-GmP" customClass="FavoriteCell" customModule="FavoritesList" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="50" width="393" height="121"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="d1a-0n-GmP" id="rdY-zm-TMr">
@@ -31,7 +31,7 @@
                                                     <rect key="frame" x="16" y="15" width="361" height="91"/>
                                                     <subviews>
                                                         <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="film" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="NPG-cT-SK0" userLabel="Poster">
-                                                            <rect key="frame" x="0.0" y="1.9999999999999929" width="60" height="87.666666666666686"/>
+                                                            <rect key="frame" x="0.0" y="1.9999999999999929" width="60" height="87.666666666666657"/>
                                                             <color key="backgroundColor" systemColor="systemGray5Color"/>
                                                             <color key="tintColor" systemColor="secondaryLabelColor"/>
                                                             <constraints>
@@ -100,6 +100,16 @@
                                                 <constraint firstItem="B0D-yZ-cHK" firstAttribute="leading" secondItem="rdY-zm-TMr" secondAttribute="leadingMargin" id="crw-0J-IpU"/>
                                             </constraints>
                                         </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="posterImageView" destination="NPG-cT-SK0" id="hQX-2Y-W05"/>
+                                            <outlet property="star1ImageView" destination="B36-BA-XBs" id="SZC-OA-IEE"/>
+                                            <outlet property="star2ImageView" destination="BTv-va-k63" id="p8k-mB-RvL"/>
+                                            <outlet property="star3ImageView" destination="fVj-uX-Pfg" id="Zjv-Ju-6Pn"/>
+                                            <outlet property="star4ImageView" destination="pnP-CR-LqE" id="asm-w0-sSI"/>
+                                            <outlet property="star5ImageView" destination="mtU-tX-gID" id="ZdH-g9-03b"/>
+                                            <outlet property="subtitleLabel" destination="SPP-Vo-fGo" id="ICe-aK-Eg2"/>
+                                            <outlet property="titleLabel" destination="ZUX-gK-GK2" id="ZZ8-il-X6a"/>
+                                        </connections>
                                     </tableViewCell>
                                 </prototypes>
                             </tableView>

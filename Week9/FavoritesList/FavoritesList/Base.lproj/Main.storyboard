@@ -123,6 +123,9 @@
                             <constraint firstItem="1lP-0L-MFV" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="mvI-1x-Arv"/>
                         </constraints>
                     </view>
+                    <connections>
+                        <outlet property="tableView" destination="1lP-0L-MFV" id="HKq-5a-HyR"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>

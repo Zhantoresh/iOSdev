@@ -93,7 +93,7 @@
         <!--Detail View Controller-->
         <scene sceneID="iKY-Ji-JbT">
             <objects>
-                <viewController id="BeT-30-tbd" userLabel="Detail View Controller" sceneMemberID="viewController">
+                <viewController id="BeT-30-tbd" userLabel="Detail View Controller" customClass="DetailViewController" customModule="FavoritesList" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="H6C-Gg-KVp">
                         <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -202,6 +202,17 @@
                         <viewLayoutGuide key="safeArea" id="z1j-Ht-nad"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                     </view>
+                    <connections>
+                        <outlet property="descriptionLabel" destination="ufl-IE-aXd" id="klK-RW-Bft"/>
+                        <outlet property="posterImageView" destination="csZ-d0-laP" id="qvq-kb-Nle"/>
+                        <outlet property="star1ImageView" destination="dlD-8B-rHN" id="JRY-Hr-5Tw"/>
+                        <outlet property="star2ImageView" destination="LAg-Hh-pUC" id="MoH-F9-7ro"/>
+                        <outlet property="star3ImageView" destination="Y6u-H2-AeV" id="CpC-dQ-3Jh"/>
+                        <outlet property="star4ImageView" destination="oP1-Me-NYb" id="LI8-WN-fla"/>
+                        <outlet property="star5ImageView" destination="qns-bj-faJ" id="RuX-nH-7GS"/>
+                        <outlet property="subtitleLabel" destination="MTQ-ue-dhl" id="LSu-1n-rhh"/>
+                        <outlet property="titleLabel" destination="Pev-Q8-MGh" id="SgR-ME-CyH"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="uMc-7Z-qmo" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>

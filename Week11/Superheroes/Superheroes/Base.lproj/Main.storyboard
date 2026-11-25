@@ -20,13 +20,72 @@
                                 <rect key="frame" x="0.0" y="165" width="393" height="653"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                 <prototypes>
-                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" id="doH-Hx-oJf">
-                                        <rect key="frame" x="0.0" y="50" width="393" height="52"/>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="HeroCell" id="doH-Hx-oJf" customClass="HeroCell" customModule="Superheroes" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="70"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="doH-Hx-oJf" id="LGH-Uw-rAz">
-                                            <rect key="frame" x="0.0" y="0.0" width="393" height="52"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="70"/>
                                             <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vsq-Xp-az2" userLabel="Card View">
+                                                    <rect key="frame" x="16" y="6" width="361" height="58"/>
+                                                    <subviews>
+                                                        <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="daR-eU-Fih" userLabel="Row Stack">
+                                                            <rect key="frame" x="16" y="14" width="329" height="30"/>
+                                                            <subviews>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="questionmark.circle.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="8He-iE-K8T" userLabel="Gender Image ">
+                                                                    <rect key="frame" x="0.0" y="0.33333333333333215" width="30" height="29.333333333333332"/>
+                                                                    <color key="tintColor" systemColor="systemGrayColor"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="width" constant="30" id="GR4-RQ-ZQX"/>
+                                                                        <constraint firstAttribute="height" constant="30" id="GeE-8x-DkR"/>
+                                                                    </constraints>
+                                                                </imageView>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="249" verticalHuggingPriority="251" text="Hero Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VeV-P6-bKS" userLabel="Name Label">
+                                                                    <rect key="frame" x="42" y="5" width="265" height="20.333333333333332"/>
+                                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                                                                    <nil key="textColor"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="chevron.right" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="YU9-AO-abf" userLabel="Chevron">
+                                                                    <rect key="frame" x="319" y="8.6666666666666661" width="10" height="12.999999999999998"/>
+                                                                    <color key="tintColor" systemColor="tertiaryLabelColor"/>
+                                                                    <constraints>
+                                                                        <constraint firstAttribute="width" constant="10" id="K4d-5v-kcg"/>
+                                                                        <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="16" id="fNs-Tp-a7l"/>
+                                                                        <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="10" id="y5m-Xp-f9N"/>
+                                                                        <constraint firstAttribute="height" constant="16" id="z64-O1-O0K"/>
+                                                                    </constraints>
+                                                                </imageView>
+                                                            </subviews>
+                                                        </stackView>
+                                                    </subviews>
+                                                    <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                                                    <constraints>
+                                                        <constraint firstItem="daR-eU-Fih" firstAttribute="top" secondItem="vsq-Xp-az2" secondAttribute="top" constant="14" id="TIv-h6-Lv4"/>
+                                                        <constraint firstItem="daR-eU-Fih" firstAttribute="leading" secondItem="vsq-Xp-az2" secondAttribute="leading" constant="16" id="mdI-iH-563"/>
+                                                        <constraint firstAttribute="trailing" secondItem="daR-eU-Fih" secondAttribute="trailing" constant="16" id="tG9-M6-4Ek"/>
+                                                        <constraint firstAttribute="bottom" secondItem="daR-eU-Fih" secondAttribute="bottom" constant="14" id="uiU-Q0-sqa"/>
+                                                    </constraints>
+                                                    <userDefinedRuntimeAttributes>
+                                                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                            <integer key="value" value="14"/>
+                                                        </userDefinedRuntimeAttribute>
+                                                    </userDefinedRuntimeAttributes>
+                                                </view>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="vsq-Xp-az2" firstAttribute="leading" secondItem="LGH-Uw-rAz" secondAttribute="leading" constant="16" id="7c3-4P-4i9"/>
+                                                <constraint firstAttribute="trailing" secondItem="vsq-Xp-az2" secondAttribute="trailing" constant="16" id="T18-38-uI0"/>
+                                                <constraint firstItem="vsq-Xp-az2" firstAttribute="top" secondItem="LGH-Uw-rAz" secondAttribute="top" constant="6" id="oFi-9P-3wg"/>
+                                                <constraint firstAttribute="bottom" secondItem="vsq-Xp-az2" secondAttribute="bottom" constant="6" id="zdl-I5-TZe"/>
+                                            </constraints>
                                         </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="cardView" destination="vsq-Xp-az2" id="TTK-8p-aX2"/>
+                                            <outlet property="genderImageView" destination="8He-iE-K8T" id="E7Y-GC-pHG"/>
+                                            <outlet property="nameLabel" destination="VeV-P6-bKS" id="HiX-HL-UnN"/>
+                                        </connections>
                                     </tableViewCell>
                                 </prototypes>
                             </tableView>
@@ -71,8 +130,19 @@
         </scene>
     </scenes>
     <resources>
+        <image name="chevron.right" catalog="system" width="93" height="128"/>
+        <image name="questionmark.circle.fill" catalog="system" width="128" height="128"/>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGrayColor">
+            <color red="0.55686274509803924" green="0.55686274509803924" blue="0.57647058823529407" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="tertiaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.29803921568627451" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>

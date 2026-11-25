@@ -105,6 +105,10 @@
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" title="Heroes" largeTitleDisplayMode="always" id="pe0-wb-xQf"/>
+                    <connections>
+                        <outlet property="activityIndicator" destination="jXj-Dt-EPb" id="5PU-9L-drX"/>
+                        <outlet property="tableView" destination="C6B-CM-96f" id="Ovb-1a-0zI"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>

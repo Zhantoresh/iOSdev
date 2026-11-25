@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="1mL-8P-LHk">
-    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
@@ -13,25 +13,25 @@
             <objects>
                 <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Superheroes" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="C6B-CM-96f">
-                                <rect key="frame" x="0.0" y="165" width="393" height="653"/>
+                                <rect key="frame" x="0.0" y="168" width="440" height="754"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                 <prototypes>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="HeroCell" id="doH-Hx-oJf" customClass="HeroCell" customModule="Superheroes" customModuleProvider="target">
-                                        <rect key="frame" x="0.0" y="50" width="393" height="70"/>
+                                        <rect key="frame" x="0.0" y="50" width="440" height="70"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="doH-Hx-oJf" id="LGH-Uw-rAz">
-                                            <rect key="frame" x="0.0" y="0.0" width="393" height="70"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="440" height="70"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vsq-Xp-az2" userLabel="Card View">
-                                                    <rect key="frame" x="16" y="6" width="361" height="58"/>
+                                                    <rect key="frame" x="16" y="6" width="408" height="58"/>
                                                     <subviews>
                                                         <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="daR-eU-Fih" userLabel="Row Stack">
-                                                            <rect key="frame" x="16" y="14" width="329" height="30"/>
+                                                            <rect key="frame" x="16" y="14" width="376" height="30"/>
                                                             <subviews>
                                                                 <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="questionmark.circle.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="8He-iE-K8T" userLabel="Gender Image ">
                                                                     <rect key="frame" x="0.0" y="0.33333333333333215" width="30" height="29.333333333333332"/>
@@ -42,13 +42,13 @@
                                                                     </constraints>
                                                                 </imageView>
                                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="249" verticalHuggingPriority="251" text="Hero Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VeV-P6-bKS" userLabel="Name Label">
-                                                                    <rect key="frame" x="42" y="5" width="265" height="20.333333333333332"/>
+                                                                    <rect key="frame" x="42" y="5" width="312" height="20.333333333333332"/>
                                                                     <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
                                                                     <nil key="textColor"/>
                                                                     <nil key="highlightedColor"/>
                                                                 </label>
                                                                 <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="chevron.right" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="YU9-AO-abf" userLabel="Chevron">
-                                                                    <rect key="frame" x="319" y="8.6666666666666661" width="10" height="12.999999999999998"/>
+                                                                    <rect key="frame" x="366" y="8.6666666666666661" width="10" height="12.999999999999998"/>
                                                                     <color key="tintColor" systemColor="tertiaryLabelColor"/>
                                                                     <constraints>
                                                                         <constraint firstAttribute="width" constant="10" id="K4d-5v-kcg"/>
@@ -90,7 +90,7 @@
                                 </prototypes>
                             </tableView>
                             <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="jXj-Dt-EPb">
-                                <rect key="frame" x="178" y="407.66666666666669" width="37" height="37"/>
+                                <rect key="frame" x="201.66666666666666" y="459.66666666666669" width="37" height="37"/>
                             </activityIndicatorView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
@@ -114,13 +114,120 @@
             </objects>
             <point key="canvasLocation" x="1063.3587786259541" y="113.38028169014085"/>
         </scene>
+        <!--Detail View Controller-->
+        <scene sceneID="L4e-0a-qDt">
+            <objects>
+                <viewController id="HdQ-sQ-Da5" userLabel="Detail View Controller" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="J2t-XM-uMK">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mtA-t1-uu7">
+                                <rect key="frame" x="0.0" y="62" width="440" height="860"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="YlT-q3-kEA" userLabel="Content View">
+                                        <rect key="frame" x="0.0" y="0.0" width="440" height="727.33333333333337"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="kDu-88-ciR" userLabel="Main Stack ">
+                                                <rect key="frame" x="16" y="16" width="408" height="687.33333333333337"/>
+                                                <subviews>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="dvj-wo-uG6" userLabel="Hero Image">
+                                                        <rect key="frame" x="0.0" y="0.0" width="408" height="544"/>
+                                                        <color key="backgroundColor" systemColor="secondarySystemBackgroundColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="width" secondItem="dvj-wo-uG6" secondAttribute="height" multiplier="3:4" id="x2N-pO-cOM"/>
+                                                        </constraints>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <integer key="value" value="20"/>
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                    </imageView>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hero Name" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6jh-Rn-kzA" userLabel="Name Label">
+                                                        <rect key="frame" x="0.0" y="560" width="408" height="38.333333333333371"/>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="32"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="55Y-f7-HXp" userLabel="Badge Row">
+                                                        <rect key="frame" x="0.0" y="614.33333333333337" width="408" height="26"/>
+                                                        <subviews>
+                                                            <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Good" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oax-b7-WWD" userLabel="Alignment Badge">
+                                                                <rect key="frame" x="0.0" y="0.0" width="84" height="26"/>
+                                                                <color key="backgroundColor" systemColor="systemGreenColor"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="84" id="608-EO-Vin"/>
+                                                                    <constraint firstAttribute="height" constant="26" id="BfU-IO-bng"/>
+                                                                </constraints>
+                                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="13"/>
+                                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <nil key="highlightedColor"/>
+                                                                <userDefinedRuntimeAttributes>
+                                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                        <integer key="value" value="13"/>
+                                                                    </userDefinedRuntimeAttribute>
+                                                                </userDefinedRuntimeAttributes>
+                                                            </label>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="249" verticalHuggingPriority="251" text="Marvel Comics" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Kux-ig-eHM" userLabel="Publisher Label">
+                                                                <rect key="frame" x="94" y="4" width="314" height="18"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="jTy-r6-0F7" userLabel="Section Control">
+                                                        <rect key="frame" x="0.0" y="656.33333333333337" width="408" height="32"/>
+                                                        <segments>
+                                                            <segment title="Stats"/>
+                                                            <segment title="Appearance"/>
+                                                            <segment title="Bio"/>
+                                                        </segments>
+                                                    </segmentedControl>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="kDu-88-ciR" secondAttribute="trailing" constant="16" id="gqk-lx-vEB"/>
+                                            <constraint firstItem="kDu-88-ciR" firstAttribute="top" secondItem="YlT-q3-kEA" secondAttribute="top" constant="16" id="hwd-ei-YXA"/>
+                                            <constraint firstItem="kDu-88-ciR" firstAttribute="leading" secondItem="YlT-q3-kEA" secondAttribute="leading" constant="16" id="ikz-Ca-EuQ"/>
+                                            <constraint firstAttribute="bottom" secondItem="kDu-88-ciR" secondAttribute="bottom" constant="24" id="nlQ-fD-scP"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="YlT-q3-kEA" firstAttribute="trailing" secondItem="T8C-IL-ETX" secondAttribute="trailing" id="TeK-9Y-6Eu"/>
+                                    <constraint firstItem="YlT-q3-kEA" firstAttribute="width" secondItem="NVx-oH-VkF" secondAttribute="width" id="aYf-Lg-MiX"/>
+                                    <constraint firstItem="YlT-q3-kEA" firstAttribute="top" secondItem="T8C-IL-ETX" secondAttribute="top" id="fNI-Ij-NVS"/>
+                                    <constraint firstItem="YlT-q3-kEA" firstAttribute="bottom" secondItem="T8C-IL-ETX" secondAttribute="bottom" id="pbA-Fd-Kg0"/>
+                                    <constraint firstItem="YlT-q3-kEA" firstAttribute="leading" secondItem="T8C-IL-ETX" secondAttribute="leading" id="q2p-Ui-3vn"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="T8C-IL-ETX"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="NVx-oH-VkF"/>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="h0J-4f-Ccj"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="mtA-t1-uu7" firstAttribute="leading" secondItem="h0J-4f-Ccj" secondAttribute="leading" id="ADb-8a-wy2"/>
+                            <constraint firstItem="mtA-t1-uu7" firstAttribute="top" secondItem="h0J-4f-Ccj" secondAttribute="top" id="Pln-TL-iIv"/>
+                            <constraint firstItem="h0J-4f-Ccj" firstAttribute="trailing" secondItem="mtA-t1-uu7" secondAttribute="trailing" id="lX6-Ge-Sqt"/>
+                            <constraint firstItem="h0J-4f-Ccj" firstAttribute="bottom" secondItem="mtA-t1-uu7" secondAttribute="bottom" id="mNq-lW-pxa"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="spI-CY-GqS" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2004" y="113"/>
+        </scene>
         <!--Navigation Controller-->
         <scene sceneID="RCs-cu-tQR">
             <objects>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="1mL-8P-LHk" sceneMemberID="viewController">
                     <toolbarItems/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="kyr-PP-3MU">
-                        <rect key="frame" x="0.0" y="59" width="393" height="106"/>
+                        <rect key="frame" x="0.0" y="62" width="440" height="106"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
@@ -136,6 +243,9 @@
     <resources>
         <image name="chevron.right" catalog="system" width="93" height="128"/>
         <image name="questionmark.circle.fill" catalog="system" width="128" height="128"/>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
         <systemColor name="secondarySystemBackgroundColor">
             <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
@@ -144,6 +254,9 @@
         </systemColor>
         <systemColor name="systemGrayColor">
             <color red="0.55686274509803924" green="0.55686274509803924" blue="0.57647058823529407" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156862745098" green="0.7803921568627451" blue="0.34901960784313724" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
         <systemColor name="tertiaryLabelColor">
             <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.29803921568627451" colorSpace="custom" customColorSpace="sRGB"/>

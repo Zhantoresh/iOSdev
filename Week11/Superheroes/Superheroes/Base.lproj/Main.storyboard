@@ -85,6 +85,7 @@
                                             <outlet property="cardView" destination="vsq-Xp-az2" id="TTK-8p-aX2"/>
                                             <outlet property="genderImageView" destination="8He-iE-K8T" id="E7Y-GC-pHG"/>
                                             <outlet property="nameLabel" destination="VeV-P6-bKS" id="HiX-HL-UnN"/>
+                                            <segue destination="HdQ-sQ-Da5" kind="show" identifier="showDetail" id="dqe-HZ-Tue"/>
                                         </connections>
                                     </tableViewCell>
                                 </prototypes>
@@ -123,7 +124,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mtA-t1-uu7">
-                                <rect key="frame" x="0.0" y="62" width="440" height="860"/>
+                                <rect key="frame" x="0.0" y="116" width="440" height="806"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="YlT-q3-kEA" userLabel="Content View">
                                         <rect key="frame" x="0.0" y="0.0" width="440" height="1591.3333333333333"/>
@@ -282,7 +283,7 @@
                                                                                 </subviews>
                                                                             </stackView>
                                                                             <progressView opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="am5-fp-Zfa" userLabel="Speed Bar">
-                                                                                <rect key="frame" x="0.0" y="19.999999999999886" width="376" height="8"/>
+                                                                                <rect key="frame" x="0.0" y="20" width="376" height="8"/>
                                                                                 <constraints>
                                                                                     <constraint firstAttribute="height" constant="8" id="uYN-yj-0hL"/>
                                                                                 </constraints>
@@ -612,6 +613,7 @@
                             <constraint firstItem="h0J-4f-Ccj" firstAttribute="bottom" secondItem="mtA-t1-uu7" secondAttribute="bottom" id="mNq-lW-pxa"/>
                         </constraints>
                     </view>
+                    <navigationItem key="navigationItem" largeTitleDisplayMode="never" id="Q0r-ZF-ahj"/>
                     <connections>
                         <outlet property="alignmentBadgeLabel" destination="Yj5-DI-hg0" id="tvh-0E-n6a"/>
                         <outlet property="appearanceCard" destination="i4z-Sj-KMO" id="hae-o7-Hzz"/>

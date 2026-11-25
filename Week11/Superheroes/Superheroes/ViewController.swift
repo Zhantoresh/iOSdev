@@ -7,6 +7,7 @@ final class ViewController: UIViewController {
 
     private let service: HeroServicing = HeroService()
     private let cellIdentifier = "HeroCell"
+    private let detailSegueIdentifier = "showDetail"
     private var heroes: [Hero] = []
 
     override func viewDidLoad() {
@@ -15,12 +16,35 @@ final class ViewController: UIViewController {
         loadHeroes()
     }
 
+    
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        if let selectedIndexPath = tableView.indexPathForSelectedRow {
+            tableView.deselectRow(at: selectedIndexPath, animated: animated)
+        }
+    }
+
+    
+    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+        super.prepare(for: segue, sender: sender)
+
+        guard segue.identifier == detailSegueIdentifier,
+              let detailViewController = segue.destination as? DetailViewController,
+              let selectedIndexPath = tableView.indexPathForSelectedRow else {
+            return
+        }
+
+        detailViewController.hero = heroes[selectedIndexPath.row]
+    }
+
     // MARK: - Loading
 
+    
     private func loadHeroes() {
         activityIndicator.startAnimating()
 
         service.fetchHeroes { [weak self] result in
+            
             DispatchQueue.main.async {
                 guard let self else { return }
                 self.activityIndicator.stopAnimating()
@@ -36,7 +60,7 @@ final class ViewController: UIViewController {
         }
     }
 
-
+    
     private func showError(_ error: Error) {
         let alert = UIAlertController(
             title: "Couldn't load heroes",
